@@ -1,6 +1,15 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: #4682B4;
     font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+#icon {
+    width: 200px;
 }
 
 .container {
@@ -13,11 +22,22 @@ body {
     border-radius: 10px;
 }
 
+.container-side {
+    flex: 30%;
+    padding: 30px;
+}
+
+.container-main {
+    flex: 70%;
+    padding: 30px;
+}
+
 .container-item {
+    flex: wrap;
     justify-content: center;
-    margin: 10px;
-    padding: 5px;
     text-align: center;
+    margin: 20px;
+    padding: 30px;
 }
 
 .box {
