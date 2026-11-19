@@ -33,11 +33,11 @@ body {
 }
 
 .container-item {
-    flex: wrap;
+    align-items: center;
     justify-content: center;
     text-align: center;
-    margin: 20px;
-    padding: 30px;
+    margin: auto;
+    padding: auto;
 }
 
 .box {
