@@ -35,9 +35,6 @@ function changeBackground(index) {
     }
 }
 
-// issue to debug: pressing prev/next buttons causes
-//  the background image to default to else statement
-
 // previous and next buttons
 
 function handlePrevious() {
