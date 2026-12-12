@@ -3,6 +3,10 @@
 }
 
 body {
+    background-image: url('attachments/artwork.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
     background-color: #4682B4;
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
@@ -15,8 +19,8 @@ body {
 .container {
     display: flex;
     flex-wrap: wrap;
-    margin: 0 25px 0 25px;
-    padding: 10px;
+    margin: 75px 100px 75px 100px;
+    padding: 30px;
     background-color: white;
     border: 10px solid #FF8C00;
     border-radius: 10px;
@@ -30,6 +34,7 @@ body {
 .container-main {
     flex: 70%;
     padding: 30px;
+    border: 5px solid #FF8C00;
 }
 
 .container-item {
@@ -66,9 +71,11 @@ img {
 
 button {
     color: white;
+    font-size: 16px;
     background-color: #4682B4;
     text-decoration: none;
     border: none;
+    border-radius: 5px;
     padding: 10px 20px 10px 20px;
 }
 
@@ -83,4 +90,12 @@ a {
 
 a:hover {
     color: blue;
+}
+
+.togglebg {
+    background-color: #B03A26;
+}
+
+.togglebg:hover {
+    background-color: #E96952;
 }
