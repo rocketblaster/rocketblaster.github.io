@@ -8,8 +8,11 @@
     <script src="index.js" defer></script>
 </head>
 <body>
-<div>
+<div class="controls">
     <button onclick="hideContainer()" class="togglebg" id="backgroundToggle">Click to hide container</button>
+    <button onclick="changeBackground(-1)" class="togglebg" id="previousbtn"><</button>
+    <p>Background Select</p>
+    <button onclick="changeBackground(1)" class="togglebg" id="nextbtn">></button>
 </div>
     <div class="container" id="hideContainer">
         <div class="container-item">

@@ -19,7 +19,7 @@ body {
 .container {
     display: flex;
     flex-wrap: wrap;
-    margin: 75px 100px 75px 100px;
+    margin: 25px 100px 75px 100px;
     padding: 30px;
     background-color: white;
     border: 10px solid #FF8C00;
@@ -96,4 +96,16 @@ a:hover {
 
 .togglebg:hover {
     background-color: #E96952;
+}
+
+.controls {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.controls > p {
+    color: white;
+    background-color: #B03A26;
+    margin: 0;
+    padding: 20px;
 }
