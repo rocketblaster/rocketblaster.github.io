@@ -15,7 +15,7 @@ function FirstImage(){
 // if statement to wrap the button in a specific id
 const backHomeBtn = document.getElementById("backHome");
 if (backHomeBtn) {
-    backhomeBtn.onclick = function () {
+    backHomeBtn.onclick = function () {
     location.href = "index.html";
     };
 };
