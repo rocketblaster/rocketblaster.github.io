@@ -16,8 +16,8 @@ document.getElementById("backHome").onclick = function (){
     location.href = "index.html";
 };
 
-function toggleBackground(){
-    var background = document.getElementById("toggleContainer")
+function hideContainer(){
+    var background = document.getElementById("hideContainer")
     if (background.style.display === "none") { // here I define this none variable for boolean op
         background.style.display = "block";
     } else {
