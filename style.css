@@ -56,7 +56,8 @@ body {
 } 
 
 .box:hover {
-    background-color: #ffa434;
+    width: 215px;
+    transform: scale(1.05);
 }
 
 h1 {
