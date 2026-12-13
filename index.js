@@ -42,8 +42,10 @@ function handleNext() {
     changeBackground(imageIndex);
 }
 
+if (previousBtn && nextBtn ) {
 previousBtn.addEventListener("click", handlePrevious);
 nextBtn.addEventListener("click", handleNext);
+}
 
 function hideContainer(){
     const background = document.getElementById("hideContainer")
