@@ -3,6 +3,7 @@
 }
 
 body {
+    font-family: 'Elms Sans', Arial, Helvetica, sans-serif;
     background-image: url('attachments/artwork.jpg');
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -10,7 +11,6 @@ body {
     background-position: center;
     min-height: 100vh;
     background-color: #4682B4;
-    font-family: Arial, Helvetica, sans-serif;
     margin: 0;
 }
 
@@ -24,13 +24,30 @@ body {
     margin: 25px 100px 75px 100px;
     padding: 30px;
     background-color: white;
-    border: 10px solid #91d9e9;
+    border: 10px solid #db6b5c;
     border-radius: 10px;
 }
 
 .container-side {
     flex: 30%;
-    padding: 30px;
+    margin: 0 auto;
+    padding: 5px;
+    background-color: #cce1d9;
+}
+
+.container-side > p {
+    color: #2c3431;
+}
+
+.container-side > h1 {
+    background-color: #2c3431;
+    margin: 0;
+    padding: 0 30px 0 30px;
+    width: 100%;
+}
+
+.container-side > img {
+    margin: 16px;
 }
 
 .container-main {
@@ -60,10 +77,18 @@ body {
 }
 
 h1 {
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 0;
     color: white;
     background-color: #2c3431;
+}
+
+h2 {
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    color: #2c3431;
+    border: #db6b5c;
+    border-bottom-style: solid;
 }
 
 img {
