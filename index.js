@@ -3,10 +3,10 @@ let isFirstImage = true;
 function FirstImage(){
     let myImage = document.querySelector('#myImage');
     if (isFirstImage) { 
-        myImage.src = "attachments/airplane.png";
+        myImage.src = "attachments/bike.PNG";
     }
     else {
-        myImage.src = "attachments/airplane2.jpg";
+        myImage.src = "attachments/airplane.png";
     }   
 
     isFirstImage = !isFirstImage;
