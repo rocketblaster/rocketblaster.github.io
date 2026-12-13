@@ -1,11 +1,3 @@
-// if statement to wrap the button in a specific id
-const backHomeBtn = document.getElementById("backHome");
-if (backHomeBtn) {
-    backHomeBtn.onclick = function () {
-    location.href = "index.html";
-    };
-};
-
 const previousBtn = document.getElementById("previous-btn");
 const nextBtn = document.getElementById("next-btn");
 let imageIndex = 1;
