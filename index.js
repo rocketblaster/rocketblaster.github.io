@@ -1,17 +1,3 @@
-let isFirstImage = true;
-
-function FirstImage(){
-    let myImage = document.querySelector('#myImage');
-    if (isFirstImage) { 
-        myImage.src = "attachments/bike.PNG";
-    }
-    else {
-        myImage.src = "attachments/airplane.png";
-    }   
-
-    isFirstImage = !isFirstImage;
-}
-
 // if statement to wrap the button in a specific id
 const backHomeBtn = document.getElementById("backHome");
 if (backHomeBtn) {
