@@ -39,6 +39,7 @@ previousBtn.addEventListener("click", handlePrevious);
 nextBtn.addEventListener("click", handleNext);
 }
 
+// show/hide container
 function hideContainer(){
     const background = document.getElementById("hideContainer")
     if (background.style.display === "none") { // here I define this none variable for boolean op
@@ -46,4 +47,10 @@ function hideContainer(){
     } else {
         background.style.display = "none";
     }
+}
+
+// color scheme adjustment button
+function darkMode() {
+    const element = document.querySelector(".container");
+    element.classList.toggle("dark-mode");
 }

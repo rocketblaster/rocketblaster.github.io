@@ -143,3 +143,9 @@ a:hover {
         padding: 20px;
     }
 }
+
+.dark-mode {
+    background-color: #dfe5f5;
+    color: white;
+    border: 10px solid #085241;
+}
