@@ -12,6 +12,7 @@ body {
     min-height: 100vh;
     background-color: #4682B4;
     margin: 0;
+    padding: 0;
 }
 
 #icon {
@@ -96,6 +97,7 @@ img {
 }
 
 .backhome {
+    align-self: center;
     color: white;
     font-size: 16px;
     background-color: #4682B4;
@@ -148,4 +150,26 @@ a:hover {
     background-color: #dfe5f5;
     color: white;
     border: 10px solid #085241;
+}
+
+.gallery {
+    justify-content: flex-start;
+}
+
+.gallery-content {
+    display: inline-block;
+    width: 256px;
+    border: 1px solid black;
+    margin: 18px;
+}
+
+.gallery-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.bottom-nav {
+    display: flex;
+    margin-top: auto;
+    justify-content: flex-start;
 }
