@@ -18,26 +18,38 @@
                 <h2>Featured</h2>
             </div>
             <div class="gallery">
-                <div class="gallery-content">
+                <div onclick="openModal()" class="gallery-content">
                     <img src="attachments/airplane.png">
                     <p>A placeholder image</p>
                 </div>
-                <div class="gallery-content">
-                    <img src="attachments/airplane2.jpg">
+                <div onclick="openModal()" class="gallery-content">
+                    <img src="attachments/airplane2.jpg" class="gallery-img">
                     <p>A place holder image</p>
                 </div>
-                <div class="gallery-content">
-                    <img src="attachments/airplane.png">
+                <div onclick="openModal()" class="gallery-content">
+                    <img src="attachments/airplane.png" class="gallery-img">
                     <p>A placeholder image</p>
                 </div>
-                <div class="gallery-content">
-                    <img src="attachments/airplane2.jpg">
+                <div onclick="openModal()" class="gallery-content">
+                    <img src="attachments/airplane2.jpg" class="gallery-img">
                     <p>A place holder image</p>
                 </div>
             </div>
         <div class="bottom-nav">
         <a class="backhome" href="index.html">Back to home</a>
         </div>
+
+            <div id="myModal" class="modal">
+                
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal()">&times;</span>
+                    <img src="attachments/airplane.png">
+                    <p>A caption about the picture.</p>
+                </div>
+
+            </div>
+
+
         </div>
     </div>
 </body>

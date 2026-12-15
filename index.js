@@ -54,3 +54,27 @@ function darkMode() {
     const element = document.querySelector(".container");
     element.classList.toggle("dark-mode");
 }
+
+const modal = document.getElementById("myModal");
+const span = document.getElementsByClassName("close")[0];
+
+// click on container!
+function openModal(){
+    document.getElementById("myModal").style.display = "block"; 
+}
+
+function closeModal(){
+    document.getElementById("myModal").style.display = "none";
+}
+
+// click on x
+span.onclick = function() {
+    modal.style.display = "none";
+}
+
+// click outside modal
+window.onclick = function(event) {
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
