@@ -113,12 +113,6 @@ img {
     color: white;
 }
 
-
-.container-item > a {
-    color: black;
-    text-decoration: none;
-}
-
 a:hover {
     color: blue;
 }
@@ -152,6 +146,7 @@ a:hover {
     border: 10px solid #085241;
 }
 
+/* Gallery Box */
 .gallery {
     display: flex;
     flex-wrap: wrap;
@@ -160,9 +155,23 @@ a:hover {
 
 .gallery-content {
     display: inline-block;
+    text-align: left;
     width: 256px;
     border: 1px solid black;
     margin: 18px;
+}
+
+.gallery-content:hover {
+    border: 1px solid #5fa7e3;
+}
+
+.gallery-content > p {
+    padding: 8px;
+}
+
+.gallery-content > a {
+   float: right;
+   padding: 8px;
 }
 
 .gallery-content img {
@@ -175,11 +184,6 @@ a:hover {
     display: flex;
     margin-top: auto;
     justify-content: flex-start;
-}
-
-/** Not sure if this helped. **/
-.heading {
-    align-items: center;
 }
 
 /** Modal box **/
@@ -216,4 +220,9 @@ a:hover {
     color: black;
     text-decoration: none;
     cursor: pointer;
+}
+
+.page-icons {
+    color: black;
+    text-decoration: none;
 }

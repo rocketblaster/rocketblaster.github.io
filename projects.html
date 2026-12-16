@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="container-item">
+            <div class="heading">
+                <h1>Projects</h1>
+                <h2>Featured</h2>
+            </div>
+            <p>I mostly specialize in hardware projects, but I hope to learn programming more! I want to learn more Javascript so I can create backend websites with Typescript frameworks woah. One day...</p>
+            <a href="https://github.com/rocketblaster">Link to my GitHub repository</a>
+            <div class="gallery">
+                <div class="gallery-content">
+                    <img src="attachments/zine.png" class="gallery-img" alt="A zine of an airplane shaped USB hub port circuit board">
+                    <p>A USB Hub shaped airplane port! Features a zine, schematic, board, BOM and my own art as silkscreen</p>
+                    <a href="https://github.com/rocketblaster/Airplane-USB-Hub-Port">Learn More &#8594;</a>
+                </div>
+                <div class="gallery-content">
+                    <img src="attachments/devboard.png" class="gallery-img" alt="Custom printed circuit development board with various components">
+                    <p>A development board made using a bare ESP32-C3 chip and with a 3D printed case made in Fusion 360. Made as part of a weekly challenge for Resolution.</p>
+                    <a href="https://github.com/rocketblaster/Devboard">Learn More &#8594;</a>
+                </div>
+                <div class="gallery-content">
+                    <img src="attachments/keychain.png" class="gallery-img" alt="Preview of the husky with a purple bandana in the printed circuit board editor">
+                    <p>It is a PCB keychain using EasyEDA's multicolor layer feature with my own art on it. This project is my own hand drawn art made on Procreate.</p>
+                    <a href="https://github.com/rocketblaster/PCB-Keychain-design">Learn More &#8594;</a>
+                </div>
+                <div class="gallery-content">
+                    <img src="attachments/departureboard.png" class="gallery-img" alt="Grey and yellow departure board with live arrivals on the screen">
+                    <p>This is Departure Board website to show real-time arrivals. Made with Typescript. My first ever project made with a JS framework as a complete beginner! It's currently unfinished and on hold, but I hope to learn backend.</p>
+                    <a href="https://github.com/rocketblaster/Departure-Board">Learn More &#8594;</a>
+                </div>
+            </div>
+        <div class="bottom-nav">
+        <a class="backhome" href="index.html">Back to home</a>
+        </div>
+
+            <div id="myModal" class="modal">
+                
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <img src="modal-content" id="modalImage">
+
+                    <div class="caption-container">
+                        <p id="caption"></p>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </div>
+</body>
+</html>
