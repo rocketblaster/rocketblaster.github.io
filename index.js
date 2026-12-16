@@ -58,23 +58,21 @@ function darkMode() {
 const modal = document.getElementById("myModal");
 const span = document.getElementsByClassName("close")[0];
 
-// click on container!
-function openModal(){
-    document.getElementById("myModal").style.display = "block"; 
-}
-
-function closeModal(){
-    document.getElementById("myModal").style.display = "none";
-}
-
 // click on x
 span.onclick = function() {
     modal.style.display = "none";
 }
 
-// click outside modal
-window.onclick = function(event) {
-    if (event.target == modal) {
+const modalImg = document.getElementById("modalImage")
+const caption = document.getElementById("caption")
+
+document.addEventListener("click", (event) => {
+    if (event.target.classList.contains("gallery-img")) {
+        modal.style.display = "block";
+        modalImg.src = event.target.src;
+        modalImg.alt = event.target.alt;
+        caption.textContent = event.target.alt;
+    }else if (event.target == modal) {
         modal.style.display = "none";
     }
-}
+})

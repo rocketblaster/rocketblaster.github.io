@@ -17,21 +17,22 @@
                 <h1>Art gallery</h1>
                 <h2>Featured</h2>
             </div>
+            <p>Click on a box</p>
             <div class="gallery">
-                <div onclick="openModal()" class="gallery-content">
-                    <img src="attachments/airplane.png">
+                <div class="gallery-content">
+                    <img src="attachments/airplane.png" class="gallery-img" alt="Retro livery plane">
                     <p>A placeholder image</p>
                 </div>
-                <div onclick="openModal()" class="gallery-content">
-                    <img src="attachments/airplane2.jpg" class="gallery-img">
+                <div class="gallery-content">
+                    <img src="attachments/airplane2.jpg" class="gallery-img" alt="Blue plane">
                     <p>A place holder image</p>
                 </div>
-                <div onclick="openModal()" class="gallery-content">
-                    <img src="attachments/airplane.png" class="gallery-img">
+                <div class="gallery-content">
+                    <img src="attachments/airplane.png" class="gallery-img" alt="Retro livery plane">
                     <p>A placeholder image</p>
                 </div>
-                <div onclick="openModal()" class="gallery-content">
-                    <img src="attachments/airplane2.jpg" class="gallery-img">
+                <div class="gallery-content">
+                    <img src="attachments/airplane2.jpg" class="gallery-img" alt="Blue plane">
                     <p>A place holder image</p>
                 </div>
             </div>
@@ -43,8 +44,11 @@
                 
                 <div class="modal-content">
                     <span class="close" onclick="closeModal()">&times;</span>
-                    <img src="attachments/airplane.png">
-                    <p>A caption about the picture.</p>
+                    <img src="modal-content" id="modalImage">
+
+                    <div class="caption-container">
+                        <p id="caption"></p>
+                    </div>
                 </div>
 
             </div>
