@@ -6,4 +6,4 @@ It features an about me, art gallery, projects, and contact page! Plus some cool
 
 ## Why I made this
 
-I made my project because while documents are simple, I want to be able to express myself through a website. I used VSCode to design my website.
+I made my project because while documents are simple, I want to be able to express myself through a website. I used VSCode in HTML, CSS and JS to design my website.
