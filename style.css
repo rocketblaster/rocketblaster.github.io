@@ -123,6 +123,8 @@ a:hover {
     color: white;
     font-size: 16px;
     border: none;
+    border-radius: 4px;
+    margin: 0 2px;
 }
 
 .togglebg:hover {
